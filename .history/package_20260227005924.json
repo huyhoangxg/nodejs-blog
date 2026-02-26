@@ -1,0 +1,30 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huyhoangxg/nodejs-blog.git"
+  },
+  "keywords": [
+    "nodejs",
+    "learn",
+    "nodejs"
+  ],
+  "author": "ns",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/huyhoangxg/nodejs-blog/issues"
+  },
+  "homepage": "https://github.com/huyhoangxg/nodejs-blog#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
